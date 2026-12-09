@@ -1580,17 +1580,34 @@
   ],
   "MPPI": [
    2026
+  ],
+  "VTUO": [
+   2002,
+   2001,
+   2000
+  ],
+  "ZSBA": [
+   2026
+  ],
+  "LPBG": [
+   2026
+  ],
+  "LTCU": [
+   2012,
+   2011,
+   2010,
+   2002
   ]
  },
  "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
  "aeroports_prevus": 600,
- "aeroports_ranges": 442,
- "aeroports_restants": 57,
- "restants": 57,
- "fichiers": 10888,
- "bulletins": 126036053,
- "taille_mo": 1793.0,
- "plein": false,
+ "aeroports_ranges": 446,
+ "aeroports_restants": 0,
+ "restants": 0,
+ "fichiers": 11003,
+ "bulletins": 126680311,
+ "taille_mo": 1800.3,
+ "plein": true,
  "sans_donnees": [
   "AGGA",
   "AGGE",
@@ -1613,6 +1630,7 @@
   "HLKF",
   "K74S",
   "LERJ",
+  "LPBG",
   "LPVZ",
   "MKTP",
   "MPPI",
@@ -1687,6 +1705,7 @@
   "ZLAK",
   "ZMAH",
   "ZSAQ",
+  "ZSBA",
   "ZUAS",
   "ZUBJ",
   "ZUYI",
@@ -1695,6 +1714,6 @@
   "ZWAT",
   "ZYAS"
  ],
- "maj": "2026-12-09 16:06 UTC",
- "etat": "rattrapage en cours"
+ "maj": "2026-12-09 16:32 UTC",
+ "etat": "complet"
 }
