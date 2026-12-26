@@ -1606,7 +1606,7 @@
  "restants": 0,
  "fichiers": 11003,
  "bulletins": 126680311,
- "taille_mo": 1803.8,
+ "taille_mo": 1804.1,
  "plein": true,
  "sans_donnees": [
   "AGGA",
@@ -1714,6 +1714,6 @@
   "ZWAT",
   "ZYAS"
  ],
- "maj": "2026-12-26 02:44 UTC",
+ "maj": "2026-12-26 08:49 UTC",
  "etat": "complet"
 }
