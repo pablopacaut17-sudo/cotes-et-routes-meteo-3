@@ -1604,9 +1604,9 @@
  "aeroports_ranges": 446,
  "aeroports_restants": 0,
  "restants": 0,
- "fichiers": 11175,
+ "fichiers": 11287,
  "bulletins": 126680311,
- "taille_mo": 1805.1,
+ "taille_mo": 1805.2,
  "plein": true,
  "sans_donnees": [
   "AGGA",
@@ -1714,6 +1714,6 @@
   "ZWAT",
   "ZYAS"
  ],
- "maj": "2027-01-01 04:03 UTC",
+ "maj": "2027-01-01 06:35 UTC",
  "etat": "complet"
 }
