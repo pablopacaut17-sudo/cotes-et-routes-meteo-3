@@ -1604,7 +1604,7 @@
  "aeroports_ranges": 446,
  "aeroports_restants": 0,
  "restants": 0,
- "fichiers": 11300,
+ "fichiers": 11302,
  "bulletins": 126680311,
  "taille_mo": 1805.3,
  "plein": true,
@@ -1714,6 +1714,6 @@
   "ZWAT",
   "ZYAS"
  ],
- "maj": "2027-01-02 02:01 UTC",
+ "maj": "2027-01-02 04:32 UTC",
  "etat": "complet"
 }
